@@ -1,0 +1,4 @@
+.env
+node_modules
+warns.json
+tickets.json
